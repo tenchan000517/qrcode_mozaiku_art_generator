@@ -1,0 +1,52 @@
+# Virtual Environment
+qr_env/
+venv/
+env/
+.env
+
+# Image folders
+dark/
+light/
+photos/
+
+# Generated QR codes
+*.png
+*.jpg
+*.jpeg
+
+# Archive folder
+archive/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files
+*.json
+*.csv
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
